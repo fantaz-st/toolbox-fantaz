@@ -1,0 +1,210 @@
+.root {
+  display: grid;
+  grid-template-columns: minmax(320px, 430px) minmax(0, 1fr);
+  align-items: start;
+  gap: 20px;
+}
+
+.settings,
+.previewSection {
+  margin-top: 0;
+  padding: 20px;
+  border: 1px solid #26282c;
+  border-radius: 12px;
+  background: #141518;
+}
+
+.settings h2,
+.previewSection h2 {
+  margin: 0 0 14px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.shapeGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.shapeGrid button,
+.pointsHeader button,
+.outputHeader button {
+  min-height: 36px;
+  padding: 0 9px;
+  border: 1px solid #363940;
+  border-radius: 7px;
+  background: #191a1e;
+  color: #d3d5da;
+  font-size: 12px;
+}
+
+.shapeGrid .selectedShape {
+  border-color: #7aa9ff;
+  background: #202a3a;
+  color: #fff;
+}
+
+.sizeControl {
+  display: grid;
+  gap: 10px;
+  margin-top: 20px;
+  color: #aeb2bc;
+  font-size: 13px;
+}
+
+.sizeControl input {
+  width: 100%;
+  accent-color: #3b82f6;
+}
+
+.pointsEditor {
+  margin-top: 20px;
+}
+
+.pointsHeader,
+.outputHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.pointsHeader h2,
+.outputHeader h2 {
+  margin: 0;
+}
+
+.helpText {
+  margin: 8px 0 12px;
+  color: #8d929c;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.pointsList {
+  display: flex;
+  max-height: 300px;
+  flex-direction: column;
+  gap: 8px;
+  overflow: auto;
+}
+
+.pointRow {
+  display: grid;
+  grid-template-columns: minmax(56px, 1fr) repeat(2, minmax(54px, 72px)) 30px;
+  align-items: end;
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid #26282c;
+  border-radius: 8px;
+}
+
+.pointNumber,
+.pointRow label {
+  color: #aeb2bc;
+  font-size: 12px;
+}
+
+.pointRow label {
+  display: grid;
+  gap: 4px;
+}
+
+.pointRow input {
+  width: 100%;
+  height: 32px;
+  padding: 0 6px;
+  border: 1px solid #363940;
+  border-radius: 6px;
+  background: #111215;
+  color: #ececec;
+  font: inherit;
+}
+
+.removePoint {
+  width: 30px;
+  height: 32px;
+  padding: 0 !important;
+  border: 1px solid #363940;
+  border-radius: 6px;
+  background: #191a1e;
+  color: #ececec;
+}
+
+.removePoint:disabled {
+  opacity: 0.35;
+}
+
+.previewSection {
+  min-width: 0;
+}
+
+.previewCanvas {
+  display: grid;
+  min-height: 340px;
+  place-items: center;
+  overflow: hidden;
+  border: 1px dashed #363940;
+  border-radius: 10px;
+  background-color: #111215;
+  background-image: linear-gradient(45deg, #1d1f24 25%, transparent 25%),
+    linear-gradient(-45deg, #1d1f24 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #1d1f24 75%),
+    linear-gradient(-45deg, transparent 75%, #1d1f24 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+}
+
+.previewShape {
+  display: grid;
+  width: min(78%, 280px);
+  aspect-ratio: 1;
+  place-items: center;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6 55%, #ec4899);
+  color: white;
+  font-size: clamp(24px, 4vw, 42px);
+  font-weight: 700;
+  letter-spacing: -0.05em;
+}
+
+.output {
+  margin-top: 20px;
+}
+
+.outputHeader {
+  margin-bottom: 10px;
+}
+
+.output pre {
+  margin: 0;
+  padding: 14px;
+  overflow-x: auto;
+  border: 1px solid #26282c;
+  border-radius: 9px;
+  background: #101114;
+  color: #d3d5da;
+  font-size: 12px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.output p {
+  min-height: 1.25rem;
+  margin: 8px 0 0;
+  color: #aeb2bc;
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .root {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .shapeGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

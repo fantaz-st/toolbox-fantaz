@@ -1,0 +1,175 @@
+.root {
+  display: grid;
+  grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
+  gap: 20px;
+}
+
+.controls {
+  grid-row: span 2;
+  margin: 0;
+  padding: 18px;
+  border: 1px solid #26282c;
+  border-radius: 12px;
+  background: #141518;
+}
+
+.controlRow {
+  display: grid;
+  gap: 14px;
+}
+
+.controlRow label,
+.stop label {
+  display: grid;
+  gap: 7px;
+  color: #aeb2bc;
+  font-size: 13px;
+}
+
+.controlRow select,
+.stop input[type="number"] {
+  min-height: 38px;
+  padding: 0 10px;
+  border: 1px solid #26282c;
+  border-radius: 8px;
+  background: #111215;
+  color: #ececec;
+  font: inherit;
+}
+
+.controlRow input[type="range"] {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  accent-color: #3b82f6;
+}
+
+.presetRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.presetRow button,
+.stopsHeader button,
+.outputHeader button {
+  min-height: 34px;
+  padding: 0 11px;
+  border: 1px solid #363940;
+  border-radius: 7px;
+  background: #191a1e;
+  color: #ececec;
+  font-size: 12px;
+}
+
+.stopsHeader,
+.outputHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.stopsHeader {
+  margin: 20px 0 12px;
+}
+
+.stopsHeader h2,
+.outputHeader h2 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.stops {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 360px;
+  overflow: auto;
+}
+
+.stop {
+  display: grid;
+  grid-template-columns: minmax(60px, 1fr) minmax(80px, 1fr) 32px;
+  align-items: end;
+  gap: 8px;
+  padding: 10px;
+  border: 1px solid #26282c;
+  border-radius: 8px;
+}
+
+.stop input[type="color"] {
+  width: 100%;
+  height: 36px;
+  padding: 2px;
+  border: 1px solid #363940;
+  border-radius: 6px;
+  background: #111215;
+}
+
+.removeStop {
+  width: 32px;
+  height: 36px;
+  padding: 0 !important;
+  border: 1px solid #363940;
+  border-radius: 6px;
+  background: #191a1e;
+  color: #ececec;
+}
+
+.removeStop:disabled {
+  opacity: 0.35;
+}
+
+.preview {
+  min-height: 380px;
+  border: 1px solid #363940;
+  border-radius: 12px;
+}
+
+.output {
+  margin-top: 0;
+  min-width: 0;
+}
+
+.outputHeader {
+  margin-bottom: 10px;
+}
+
+.output pre {
+  margin: 0;
+  padding: 16px;
+  overflow-x: auto;
+  border: 1px solid #26282c;
+  border-radius: 10px;
+  background: #16171a;
+  color: #d3d5da;
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.output p {
+  min-height: 1.25rem;
+  margin: 8px 0 0;
+  color: #aeb2bc;
+  font-size: 12px;
+}
+
+@media (max-width: 850px) {
+  .root {
+    grid-template-columns: 1fr;
+  }
+
+  .controls {
+    grid-row: auto;
+  }
+
+  .preview {
+    min-height: 280px;
+  }
+}

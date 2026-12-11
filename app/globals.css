@@ -1,0 +1,394 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0e0f11;
+  color: #ececec;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.toolbox-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 24px 0;
+}
+
+.toolbox-brand {
+  color: #ececec;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.toolbox-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.toolbox-links a {
+  padding: 9px 12px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  color: #aeb2bc;
+  font-size: 13px;
+  text-decoration: none;
+  transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.toolbox-links a:hover,
+.toolbox-links a[aria-current="page"] {
+  border-color: #26282c;
+  background: #16171a;
+  color: #ececec;
+}
+
+main {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 96px 24px;
+}
+
+main.flexbox-main {
+  max-width: 1440px;
+}
+
+main.home-main {
+  max-width: 1080px;
+}
+
+.tool-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.tool-card {
+  position: relative;
+  display: flex;
+  min-height: 220px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px;
+  border: 1px solid #26282c;
+  border-radius: 14px;
+  background: #141518;
+  color: inherit;
+  text-decoration: none;
+  transition: background-color 0.15s, border-color 0.15s, transform 0.15s;
+}
+
+.tool-card:hover {
+  transform: translateY(-2px);
+  border-color: #4a4d55;
+  background: #191a1e;
+}
+
+.tool-card-number {
+  margin-bottom: 24px;
+  color: #777d88;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.tool-card-category {
+  margin-bottom: 8px;
+  color: #8d929c;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.tool-card-title {
+  margin-bottom: 8px;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.tool-card-description {
+  max-width: 42ch;
+  color: #aeb2bc;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.tool-card-arrow {
+  position: absolute;
+  right: 24px;
+  bottom: 20px;
+  color: #aeb2bc;
+  font-size: 20px;
+}
+
+h1 {
+  margin: 0 0 32px;
+  font-size: 40px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.tool-eyebrow {
+  margin: 0 0 12px;
+  color: #8d929c;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.tool-description {
+  margin: -16px 0 28px;
+  color: #aeb2bc;
+  line-height: 1.6;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+  padding: 6px;
+  border: 1px solid #26282c;
+  border-radius: 14px;
+  background: #16171a;
+  transition: border-color 0.15s;
+}
+
+.options {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.options label {
+  display: grid;
+  gap: 6px;
+  color: #aeb2bc;
+  font-size: 13px;
+}
+
+.options select {
+  min-width: 112px;
+  height: 38px;
+  border: 1px solid #26282c;
+  border-radius: 8px;
+  background: #16171a;
+  color: #ececec;
+  padding: 0 10px;
+  font: inherit;
+}
+
+.options input[type="number"] {
+  width: 120px;
+  min-width: 112px;
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #26282c;
+  border-radius: 8px;
+  background: #16171a;
+  color: #ececec;
+  font: inherit;
+}
+
+.field-error {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: #ff7a7a;
+  font-size: 13px;
+}
+
+.options .checkbox {
+  height: 38px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkbox input {
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+  flex: none;
+  padding: 0;
+  margin: 0;
+  accent-color: #ececec;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+form:focus-within {
+  border-color: #4a4d55;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 16px;
+  outline: none;
+}
+
+input::placeholder {
+  color: #5c5f66;
+}
+
+button {
+  padding: 0 22px;
+  border: 0;
+  border-radius: 10px;
+  background: #ececec;
+  color: #0e0f11;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 2px solid #aeb2bc;
+  outline-offset: 3px;
+}
+
+button.cancel {
+  background: transparent;
+  color: #ff7a7a;
+  border: 1px solid #4a2b2b;
+}
+
+.status {
+  margin: 16px 0 0;
+  color: #aeb2bc;
+  font-size: 14px;
+}
+
+.error {
+  margin: 16px 0 0;
+  color: #ff7a7a;
+  font-size: 14px;
+}
+
+section {
+  margin-top: 40px;
+}
+
+.download {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #ececec;
+  font-size: 14px;
+  text-underline-offset: 4px;
+}
+
+.preview {
+  border: 1px solid #26282c;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 640px) {
+  .toolbox-nav {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px 16px 0;
+  }
+
+  .toolbox-links {
+    width: 100%;
+  }
+
+  .toolbox-links a {
+    padding: 8px 10px;
+  }
+
+  main {
+    padding: 48px 16px;
+  }
+
+  .tool-cards {
+    grid-template-columns: 1fr;
+    margin-top: 28px;
+  }
+
+  .tool-card {
+    min-height: 190px;
+    padding: 20px;
+  }
+
+  h1 {
+    margin-bottom: 24px;
+    font-size: 32px;
+  }
+
+  form {
+    display: grid;
+  }
+
+  form button {
+    min-height: 44px;
+  }
+
+  form input {
+    min-height: 44px;
+  }
+
+  .options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .options select {
+    width: 100%;
+  }
+
+  .options input[type="number"] {
+    width: 100%;
+  }
+
+  .options .checkbox {
+    grid-column: 1 / -1;
+  }
+}
