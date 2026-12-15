@@ -68,6 +68,25 @@ main.home-main {
   max-width: 1080px;
 }
 
+.image-tools-page {
+  max-width: 1800px;
+  margin: 0 auto;
+  padding: 48px clamp(16px, 3vw, 48px) 72px;
+}
+
+.image-tools-heading {
+  max-width: 1200px;
+  margin: 0 auto 24px;
+}
+
+.image-tools-heading h1 {
+  margin-bottom: 24px;
+}
+
+.image-tools-heading .tool-description {
+  margin: 0;
+}
+
 .tool-cards {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

@@ -12,6 +12,7 @@ const tools = [
   { href: "/favicon-generator", label: "Favicon Generator" },
   { href: "/gradient", label: "CSS Gradients" },
   { href: "/clip-mask", label: "Clip Mask" },
+  { href: "/image-tools", label: "Image Tools" },
 ];
 
 export default function ToolboxNav() {

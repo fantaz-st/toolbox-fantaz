@@ -43,6 +43,13 @@ const tools = [
     title: "Clip Mask Generator",
     description: "Create custom clip-path shapes and copy the resulting CSS.",
   },
+  {
+    href: "/image-tools",
+    category: "Image processing",
+    title: "Image & Photo Tools",
+    description:
+      "Resize, crop, convert, optimize, and watermark images in your browser.",
+  },
 ];
 
 export default function Home() {
